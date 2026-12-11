@@ -1,3 +1,5 @@
+import heroImage from '../assets/hero.png';
+
 function Hero({ onNavigate }) {
   return (
     <section className="hero-section">
@@ -62,9 +64,9 @@ function Hero({ onNavigate }) {
 
         <div className="hero-image">
           <img
-            src="/images/hero.png"
-            alt="Mai-INji Cottage Stores shopping collection"
-          />
+  src={heroImage}
+  alt="Mai-INji Cottage Stores shopping collection"
+/>
 
           <div className="hero-floating-card">
             <span>✦</span>
