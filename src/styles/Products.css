@@ -1,0 +1,172 @@
+/* PRODUCTS PAGE */
+
+.products-page {
+  padding: 60px 7%;
+  background: #fff;
+  min-height: 80vh;
+}
+
+
+/* HEADER */
+
+.products-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.products-header h1 {
+  font-size: clamp(30px, 4vw, 45px);
+  color: var(--primary);
+  margin: 15px 0;
+  font-family: var(--font-heading);
+}
+
+.products-header p {
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+
+/* SEARCH AND FILTERS */
+
+.products-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.products-controls input,
+.products-controls select {
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  outline: none;
+  font-size: 13px;
+  background: white;
+}
+
+.products-controls input {
+  flex: 2;
+  min-width: 220px;
+}
+
+.products-controls select {
+  flex: 1;
+  min-width: 150px;
+}
+
+.products-controls input:focus,
+.products-controls select:focus {
+  border-color: var(--primary);
+}
+
+
+/* RESULTS */
+
+.products-result {
+  margin-bottom: 25px;
+  color: var(--gray);
+  font-size: 13px;
+}
+
+
+/* PRODUCT GRID */
+
+.products-page .products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+
+/* EMPTY SEARCH RESULTS */
+
+.no-products {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.no-products h2 {
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.no-products p {
+  color: var(--gray);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.no-products button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+  .products-page .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .products-page {
+    padding: 40px 5%;
+  }
+
+  .products-controls {
+    flex-direction: column;
+  }
+
+  .products-controls input,
+  .products-controls select {
+    width: 100%;
+  }
+
+  .products-page .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+.add-to-cart-button {
+  width: 100%;
+  padding: 13px 16px;
+  margin-top: 10px;
+  background: var(--primary);
+  color: white;
+  border: 2px solid var(--primary);
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-to-cart-button span {
+  color: var(--neon);
+  font-size: 18px;
+  margin-right: 5px;
+}
+
+.add-to-cart-button:hover {
+  background: var(--neon);
+  border-color: var(--neon);
+  color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.add-to-cart-button:hover span {
+  color: var(--primary);
+}

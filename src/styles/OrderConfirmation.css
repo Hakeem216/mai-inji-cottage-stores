@@ -1,0 +1,161 @@
+.confirmation-page {
+  min-height: 100vh;
+  padding: 60px 5%;
+  background: #f7f8f3;
+}
+
+.confirmation-card {
+  max-width: 750px;
+  margin: auto;
+  padding: 40px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.success-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e5f2dc;
+  color: #496c2c;
+  border-radius: 50%;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.confirmation-label {
+  display: block;
+  text-align: center;
+  color: #748b35;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.confirmation-card > h1 {
+  text-align: center;
+  color: #304522;
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+.confirmation-message {
+  text-align: center;
+  color: #777;
+  line-height: 1.7;
+}
+
+.order-number {
+  text-align: center;
+  background: #f3f6ed;
+  padding: 20px;
+  margin: 30px 0;
+  border-radius: 10px;
+}
+
+.order-number span {
+  color: #777;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.order-number h3 {
+  color: #354b24;
+  margin-top: 8px;
+  font-size: 22px;
+}
+
+.confirmation-details,
+.confirmed-products {
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.confirmation-details h2,
+.confirmed-products h2 {
+  color: #304522;
+  margin-bottom: 18px;
+}
+
+.confirmation-details p {
+  color: #666;
+  margin: 12px 0;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.confirmed-product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.confirmed-product img {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.confirmed-product h4 {
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.confirmed-product p {
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.confirmed-product strong {
+  color: #354b24;
+}
+
+.confirmed-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 22px 0;
+  font-size: 19px;
+}
+
+.confirmed-total strong {
+  color: #354b24;
+}
+
+.continue-shopping-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  background: #354b24;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.continue-shopping-button:hover {
+  background: #526f35;
+}
+
+@media (max-width: 600px) {
+  .confirmation-card {
+    padding: 25px 18px;
+  }
+
+  .confirmation-card > h1 {
+    font-size: 27px;
+  }
+
+  .confirmation-page {
+    padding: 30px 4%;
+  }
+}

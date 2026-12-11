@@ -1,0 +1,15 @@
+.admin-navigation {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 7%;
+  background: #f7f8f3;
+}
+
+.admin-navigation button {
+  background: #354b24;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
